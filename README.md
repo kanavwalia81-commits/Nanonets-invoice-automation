@@ -201,7 +201,7 @@ nanonets-invoice-automation/
 
 ## 👩‍💻 Author
 
-**Khushi Lathwal**
+**Kanav Walia**
 MBA Applied Finance | Chitkara University
 Specialization: GRC · ESG · Financial Automation
 
